@@ -1,0 +1,6 @@
+ - É um padrão criacional de design que permite a criação de objetos sem especificar a classe exata do objeto que será criado.
+ - Facilitar a criação de objetos
+
+Factory Method open closed principle
+ - O Factory Method define uma interface para criar um objeto, mas permite que as subclasses decidam qual classe instanciar.
+ - O Factory Method permite que uma classe delegue a responsabilidade de instanciar objetos para subclasses.
